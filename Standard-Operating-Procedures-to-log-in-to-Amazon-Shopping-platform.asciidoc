@@ -1,0 +1,19 @@
+= Logging into Amazon Shopping Platform =
+
+== Purpose ==
+This procedure outlines the steps to log in to the Amazon shopping platform to securely 
+access personal account details, track orders, and make purchases.
+
+== Pre-requisites ==
+- This SOP applies to all users accessing Amazon via desktop browsers or mobile applications.
+- Users are responsible for ensuring the security of their login credentials and reporting any unauthorized access immediately.
+
+== For Desktop Browser ==
+
+. Open a supported web browser (Chrome, Firefox, Safari, Edge).
+. Navigate to https://www.amazon.com/[Amazon Website].
+. Click on the Sign In button at the top right corner.
+. Enter your registered email or mobile number.
+. Click Continue.
+. Enter your password and click Sign-In.
+. Complete Two-Step Verification (OTP sent via SMS or app) if prompted.
