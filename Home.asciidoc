@@ -6,9 +6,12 @@ post-acute healthcare providers, including home health, hospice, pediatric, and 
 It offers end-to-end workflow automation that supports field staff compliance, clinical documentation, 
 scheduling, billing, and mobile access.
 
+
 **Targeted Users**: KanTime is used by agency administrators, schedulers, nurses, therapists, billing teams, 
 and compliance officers to deliver coordinated, high-quality patient care while 
 maintaining operational excellence.
+
+image::https://ai-techpark.com/wp-content/uploads/2023/02/KanTime-Home-Health.jpg[KanTime Home health]
 
 == Key Benefits ==
 
