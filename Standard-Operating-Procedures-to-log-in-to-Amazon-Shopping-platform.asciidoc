@@ -11,7 +11,7 @@ access personal account details, track orders, and make purchases.
 == For Desktop Browser ==
 
 . Open a supported web browser (Chrome, Firefox, Safari, Edge).
-. Navigate to https://www.amazon.com/[Amazon Website].
+. Navigate to https://www.amazon.com/
 . Click on the Sign In button at the top right corner.
 . Enter your registered email or mobile number.
 . Click Continue.
