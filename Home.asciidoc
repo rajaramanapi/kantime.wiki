@@ -1,0 +1,21 @@
+Welcome to the kantime wiki!
+
+= KanTime Overview =
+KanTime is a cloud-based enterprise software solution designed to streamline operations for 
+post-acute healthcare providers, including home health, hospice, pediatric, and personal care services. 
+It offers end-to-end workflow automation that supports field staff compliance, clinical documentation, 
+scheduling, billing, and mobile access.
+
+**Targeted Users**: KanTime is used by agency administrators, schedulers, nurses, therapists, billing teams, 
+and compliance officers to deliver coordinated, high-quality patient care while 
+maintaining operational excellence.
+
+== Key Benefits ==
+
+- **Point-of-Care Documentation**: Clinicians can document patient visits in real-time using KanTime's mobile-friendly interface, which supports both online and offline modes.
+
+- **Workflow-Driven Design**: Every user role—clinical, administrative, or financial—operates within a task-based workflow, reducing training time and ensuring regulatory compliance (CMS, HIPAA, etc.).
+
+- **Business Intelligence**: Built-in analytics and customizable dashboards help agencies make data-driven decisions and improve care outcomes.
+
+- **Interoperability**: KanTime integrates with third-party systems such as EHRs, billing platforms, and clearinghouses to maintain continuity of care and improve revenue cycle efficiency.
