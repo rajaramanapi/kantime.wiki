@@ -10,10 +10,17 @@ access personal account details, track orders, and make purchases.
 
 == For Desktop Browser ==
 
-. Open a supported web browser (Chrome, Firefox, Safari, Edge).
-. Navigate to https://www.amazon.com/
-. Click on the Sign In button at the top right corner.
-. Enter your registered email or mobile number.
-. Click Continue.
-. Enter your password and click Sign-In.
-. Complete Two-Step Verification (OTP sent via SMS or app) if prompted.
+- Open a supported web browser (Chrome, Firefox, Safari, Edge).
+- Navigate to https://www.amazon.com/
+--
+image::https://assets.aboutamazon.com/dims4/default/e41a397/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F6f%2F06%2F5690df90492481828f98ffb0ccf9%2Faa-apr2024-howtoresetprimelogin-lnline-2-1600x900.jpg[Amazon Login Page]
+- Click on the Sign In button in the top right corner of the screen.
+- Enter your registered email or mobile number.
+- Click Continue.
+--
+image::https://assets.aboutamazon.com/dims4/default/af7a578/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F52%2F63%2F7df2a88348ad9c829bcdb27e46f5%2Faa-apr2024-howtoresetprimelogin-lnline-5-1600x900.jpg[Password]
+- Enter your password and click Sign-In.
+- Complete Two-Step Verification (OTP sent via SMS or app) if prompted.
+--
+image::https://assets.aboutamazon.com/dims4/default/af7a578/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F52%2F63%2F7df2a88348ad9c829bcdb27e46f5%2Faa-apr2024-howtoresetprimelogin-lnline-5-1600x900.jpg[OTP]
+- Once logged in, a dashboard page will appear, and the user can start exploring the products they wish for.
