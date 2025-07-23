@@ -16,4 +16,4 @@ This API Reference is intended for developers of web portals or mobile applicati
 
 What's Next
 
-Account and Authentication
+[Account and Authentication](https://github.com/rajaramanapi/kantime/wiki/Account-and-Authentication)
