@@ -40,6 +40,6 @@ After entering the access token and required parameters, click the Try It! butto
 
 
 ***
-What's Next   
+What's Next --> [Sign In](https://github.com/rajaramanapi/kantime/wiki/Account-and-Authentication)
 
-Sign In                                                                                                  Return to Account and Authentication 
+Return to --> [Account & Authentication](https://github.com/rajaramanapi/kantime/wiki/Account-and-Authentication) 
