@@ -37,3 +37,9 @@ After entering the access token and required parameters, click the Try It! butto
 > Note
 > * This API Reference uses Ayla Developer Environment to run the APIs. If you want to try the example APIs in your own environments, please change the base URLs accordingly.
 > * After entering the access token and required parameters, you can copy the curl request by clicking the following icon.
+
+
+***
+What's Next   
+
+Sign In                                                                                                  Return to Account and Authentication 
