@@ -9,3 +9,11 @@ KanTime API Reference provides you with an interactive environment to learn and 
 * Payroll Services
 * Billing Services
 * Hospice Services
+## Intended Audience
+This API Reference is intended for developers of web portals or mobile applications familiar with software using RESTful services over HTTPS. Users should also be familiar with the KanTime Platform interaction with devices and users.
+
+***
+
+What's Next
+
+Account and Authentication
