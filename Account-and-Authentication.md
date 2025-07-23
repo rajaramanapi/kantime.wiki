@@ -12,4 +12,4 @@ To obtain an access token, log in to the Ayla User Service using the Sign In API
 ***
 What's next
 
-How to make API Requests
+[How to make API Requests](https://github.com/rajaramanapi/kantime/wiki/How-to-make-API-Requests)
