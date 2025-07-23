@@ -7,3 +7,9 @@ API services authenticate your API requests using your account’s access token 
 If you don’t include your access token when making an API request, or if you use an invalid or outdated access token, an error is returned.
 
 To obtain an access token, log in to the Ayla User Service using the Sign In API. This API returns an access token and refresh token. The refresh token can be used to obtain a new access token.
+
+
+***
+What's next
+
+How to make API Requests
